@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Aventura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="passo-1" class="passo ativo">
+        <p>Você está no início da aventura.</p>
+        <button class="btn-avancar" data-avancar="2">Avançar</button>
+    </div>
+
+    <div id="passo-2" class="passo">
+        <p>Você chegou em uma encruzilhada.</p>
+        <button class="btn-voltar" data-voltar="1">Voltar</button>
+        <button class="btn-avancar" data-avancar="3">Avançar</button>
+    </div>
+
+    <div id="passo-3" class="passo">
+        <p>Fim da jornada!</p>
+        <button class="btn-voltar" data-voltar="2">Voltar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
